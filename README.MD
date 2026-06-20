@@ -2,7 +2,7 @@
 
 An intelligent transaction categorization and spending analysis system that uses rules-based keyword matching combined with machine learning to automatically categorize bank transactions, and flags unusual spending patterns in real time.
 
-**Live demo:** [add your Streamlit Cloud link here after deployment]
+**Live demo:** [https://bank-statement-parser-xetgqiuyyezyjvhkwmzsoq.streamlit.app/]
 
 ## What it does
 
@@ -79,4 +79,4 @@ The dashboard will open at `http://localhost:8501`.
 ## Author
 
 Elton Lobo  
-[LinkedIn](your-linkedin-url) · eltonlobo2@gmail.com
+[LinkedIn](https://www.linkedin.com/in/elton-lobo-236326214/) · eltonlobo2@gmail.com
